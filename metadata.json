@@ -1,0 +1,6 @@
+{
+  "name": "Fluid Motion TV - Port Waikato",
+  "description": "Satellite broadcast feed, telemetry stream, and community schedule manifest for Port Waikato Rivermouth Channel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
